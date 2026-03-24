@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Brain Tweaks",
+  "version": "1.0",
+  "description": "This Chrome extension enhances your experience on brain.com.ua",
+  "content_scripts": [
+    {
+      "matches": ["https://brain.com.ua/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
